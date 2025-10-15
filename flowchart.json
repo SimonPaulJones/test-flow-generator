@@ -1,0 +1,80 @@
+{
+    "options": [
+        "Home Page",
+        "Blog Page",
+        "Product Page",
+        "Purchase Widget",
+        "Info Section",
+        "Product Hero",
+        "Home Hero",
+        "Discount Functionality",
+        "Bundle Functionality"
+    ],
+    "tests": [
+        {
+            "id": "T1",
+            "description": "Verify Home Page loads correctly",
+            "triggers": ["Home Page"]
+        },
+        {
+            "id": "T2",
+            "description": "Check Home Hero section is visible and correct",
+            "triggers": ["Home Page", "Home Hero"]
+        },
+        {
+            "id": "T3",
+            "description": "Check Product Hero section is visible and correct",
+            "triggers": ["Home Page", "Product Hero"]
+        },
+        {
+            "id": "T4",
+            "description": "Verify Blog Page loads and posts are visible",
+            "triggers": ["Blog Page"]
+        },
+        {
+            "id": "T5",
+            "description": "Verify Product Page loads for multiple products",
+            "triggers": ["Product Page"]
+        },
+        {
+            "id": "T6",
+            "description": "Check Info Section is present and accurate",
+            "triggers": ["Product Page", "Info Section"]
+        },
+        {
+            "id": "T7",
+            "description": "Test Add to Cart from Purchase Widget",
+            "triggers": ["Product Page", "Purchase Widget"]
+        },
+        {
+            "id": "T8",
+            "description": "Test Add to Cart with different product variants",
+            "triggers": ["Product Page", "Purchase Widget"]
+        },
+        {
+            "id": "T9",
+            "description": "Verify Bundle Functionality on Product Page",
+            "triggers": ["Product Page", "Bundle Functionality"]
+        },
+        {
+            "id": "T10",
+            "description": "Navigate to Cart page",
+            "triggers": ["always"]
+        },
+        {
+            "id": "T11",
+            "description": "Apply a discount code",
+            "triggers": ["Discount Functionality"]
+        },
+        {
+            "id": "T12",
+            "description": "Proceed to Checkout",
+            "triggers": ["always"]
+        },
+        {
+            "id": "T13",
+            "description": "Verify Checkout page loads",
+            "triggers": ["always"]
+        }
+    ]
+}
