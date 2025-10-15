@@ -1,6 +1,6 @@
-# Shopify Test Flow Generator
+# Test Flow Generator
 
-This is a simple web-based tool to generate a testing flowchart for Shopify stores. When changes are made to a store, you can select the areas that were modified, and this tool will generate a visual flowchart of tests to perform to ensure everything is working correctly.
+This is a simple web-based tool to generate a testing flowchart for your projects. When changes are made to a project, you can select the areas that were modified, and this tool will generate a visual flowchart of tests to perform to ensure everything is working correctly.
 
 ## How to Use
 
@@ -12,7 +12,7 @@ This is a simple web-based tool to generate a testing flowchart for Shopify stor
 
 2.  **Open the application.** Open your web browser and navigate to the URL provided by the server (usually `http://localhost:8080`).
 
-3.  **Select changes.** On the web page, you will see a list of checkboxes. Select the areas of the Shopify store that have been changed.
+3.  **Select changes.** On the web page, you will see a list of checkboxes. Select the areas of the application that have been changed.
 
 4.  **Generate flowchart.** Click the "Generate Flowchart" button. A flowchart will be generated below the form, showing the recommended testing steps.
 
